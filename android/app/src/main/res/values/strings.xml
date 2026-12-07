@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">YouSurf</string>
+    <string name="title_activity_main">YouSurf</string>
+    <string name="package_name">com.yousurf.browser</string>
+    <string name="custom_url_scheme">com.yousurf.browser</string>
+</resources>

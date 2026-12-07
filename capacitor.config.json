@@ -1,0 +1,7 @@
+{
+  "appId": "com.yousurf.browser",
+  "appName": "YouSurf",
+  "webDir": "www",
+  "server": { "allowNavigation": ["*"] },
+  "android": { "allowMixedContent": true }
+}
